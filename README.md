@@ -2,7 +2,7 @@
 
 An interactive two-page executive and financial variance dashboard built in **Tableau Public** analyzing actual vs. budget performance, scenario trends, departmental spend concentration, organizational ownership rollups, and account-level budget variances across AdventureWorks' general ledger (`FactFinance`).
 
-🔗 **[View Live Interactive Dashboard on Tableau Public]([https://public.tableau.com/app/profile/meenakshi.singh1303/viz/AdventureWorks_Finance_Analytics/ExecutiveFinancialScenarioOverview])**
+🔗 **[View Live Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/AdventureWorks_Finance_Analytics/ExecutiveFinancialScenarioOverview)**
 
 ---
 
@@ -81,10 +81,14 @@ Before building the Tableau data model, the raw warehouse tables were audited an
 
 ```text
 adventureworks-finance-analytics/
+├── data/
+│   └── AdventureWorksDW2025.bak
 ├── images/
 │   ├── executive-financial-scenario-overview.png
 │   └── account-organizational-variance-analysis.png
 ├── sql/
 │   ├── 01_audit_finance_data.sql
 │   └── 02_create_gold_finance_views.sql
+├── tableau/
+│   └── adventureworks-finance-analytics.twbx
 └── README.md
