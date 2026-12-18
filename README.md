@@ -80,17 +80,16 @@ Before building the Tableau data model, the raw warehouse tables were audited an
 ## Repository Structure
 
 ```text
-adventureworks-finance-analytics/
-├── data/
+├── data/                                        # SQL Server backup source
 │   └── AdventureWorksDW2025.bak
-├── images/
+├── images/                                      # High-resolution dashboard screenshots
 │   ├── executive-financial-scenario-overview.png
 │   └── account-organizational-variance-analysis.png
-├── sql/
+├── sql/                                         # Audit and Gold-layer T-SQL scripts
 │   ├── 01_audit_finance_data.sql
 │   └── 02_create_gold_finance_views.sql
-├── tableau/
+├── tableau/                                     # Packaged Tableau workbook
 │   └── adventureworks-finance-analytics.twbx
-├── LICENSE
-└── README.md
+├── LICENSE                                      # MIT License
+└── README.md                                    # Project documentation and overview
 ```
