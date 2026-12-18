@@ -91,4 +91,6 @@ adventureworks-finance-analytics/
 │   └── 02_create_gold_finance_views.sql
 ├── tableau/
 │   └── adventureworks-finance-analytics.twbx
+├── LICENSE
 └── README.md
+```
